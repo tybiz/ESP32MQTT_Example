@@ -1,0 +1,12 @@
+CompileFlags:
+  CompilationDatabase: .
+  Add:
+    - --target=xtensa-esp32
+  Remove:
+    - -mlongcalls
+    - -mdisable-hardware-atomics
+    - -fstrict-volatile-bitfields
+    - -fno-tree-switch-conversion
+    - -fno-jump-tables
+    - -mfix-esp32-psram-cache-issue
+    - -gdwarf-4
