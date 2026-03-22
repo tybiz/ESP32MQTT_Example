@@ -44,7 +44,7 @@ void setup() {
 
     Device::getInstance();
     wifi_manager::connectSTA("raspwifi", "12345678");
-    //ntp::config_local_time();
+    ntp::config_local_time();
 
     Serial.printf("Connecting to MQTT broker %s:%d\n", MQTT_BROKER, MQTT_PORT);
     // MQTT setup
